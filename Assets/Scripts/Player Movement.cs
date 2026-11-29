@@ -7,16 +7,14 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float xLimitRange = 5f;
     [SerializeField] private float yLimitRange = 5f;
 
-    Vector2 movement;
+    [SerializeField] private float shipRollControl = 20f;
 
-    void Start()
-    {
-        
-    }
+    Vector2 movement;
 
     void Update()
     {
         ShipTranslation();
+        ShipRotation();
     }
 
     public void OnMove(InputValue value)
@@ -35,6 +33,13 @@ public class PlayerMovement : MonoBehaviour
         float clampedYPosition = Mathf.Clamp(newYPosition, -yLimitRange, yLimitRange);
 
         transform.localPosition = new Vector3(clampedXPosition, clampedYPosition, 0f);
+    }
+
+    public void ShipRotation()
+    {
+
+        Quaternion targetRotation = Quaternion.Euler(0f, 0f, -shipRollControl * movement.x);
+        transform.localRotation = targetRotation;
     }
 
 }
