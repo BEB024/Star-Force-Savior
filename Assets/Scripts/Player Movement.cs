@@ -9,6 +9,7 @@ public class PlayerMovement : MonoBehaviour
 
     [SerializeField] private float shipRollControl = 20f;
     [SerializeField] private float shipRotationSpeed = 10f;
+    [SerializeField] private float shipPitchControl = 20f;
 
     Vector2 movement;
 
@@ -38,7 +39,10 @@ public class PlayerMovement : MonoBehaviour
 
     public void ShipRotation()
     {
-        Quaternion targetRotation = Quaternion.Euler(0f, 0f, -shipRollControl * movement.x);
+        float pitch = -shipPitchControl * movement.y;
+        float roll = -shipRollControl * movement.x;
+
+        Quaternion targetRotation = Quaternion.Euler(pitch, 0f, roll);
         transform.localRotation = Quaternion.Lerp(transform.localRotation, targetRotation, shipRotationSpeed * Time.deltaTime); // Smoothly interpolate the rotation of the ship towards the target rotation based on the shipRotationSpeed and deltaTime
     }
 
