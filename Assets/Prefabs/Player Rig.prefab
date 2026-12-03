@@ -865,7 +865,7 @@ ParticleSystem:
           m_PostInfinity: 2
           m_RotationOrder: 4
   EmissionModule:
-    enabled: 1
+    enabled: 0
     serializedVersion: 4
     rateOverTime:
       serializedVersion: 2
@@ -4854,7 +4854,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &6834652985352397500
 Transform:
   m_ObjectHideFlags: 0
@@ -5702,7 +5702,7 @@ ParticleSystem:
           m_PostInfinity: 2
           m_RotationOrder: 4
   EmissionModule:
-    enabled: 1
+    enabled: 0
     serializedVersion: 4
     rateOverTime:
       serializedVersion: 2
@@ -9683,8 +9683,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1160568294564723725}
-  - component: {fileID: 8256738474514826880}
   - component: {fileID: 5279919422912261004}
+  - component: {fileID: 8256738474514826880}
+  - component: {fileID: 126703306508689490}
   m_Layer: 0
   m_Name: Player Ship
   m_TagString: Untagged
@@ -9710,24 +9711,6 @@ Transform:
   - {fileID: 6834652985352397500}
   m_Father: {fileID: 5308059032663506381}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &8256738474514826880
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4712616069037747594}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 074d47fc20de93a4ab09015e3607f9a6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  moveSpeed: 50
-  xLimitRange: 35
-  yLimitRange: 25
-  shipRollControl: 20
-  shipRotationSpeed: 10
-  shipPitchControl: 20
 --- !u!114 &5279919422912261004
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9758,6 +9741,37 @@ MonoBehaviour:
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!114 &8256738474514826880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4712616069037747594}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 074d47fc20de93a4ab09015e3607f9a6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
+  moveSpeed: 50
+  xLimitRange: 35
+  yLimitRange: 25
+  shipRollControl: 20
+  shipRotationSpeed: 10
+  shipPitchControl: 20
+--- !u!114 &126703306508689490
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4712616069037747594}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 442f05144c2564446bb4d5f40fab0423, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerWeapon
+  laser: {fileID: 964737131175174079}
 --- !u!1 &8180805464900186702
 GameObject:
   m_ObjectHideFlags: 0

@@ -731,6 +731,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 126703306508689490, guid: 79ff3110ab08f6e48a3af2d05f3106fd, type: 3}
+      propertyPath: primaryLaser
+      value: 
+      objectReference: {fileID: 7652415173220899373}
+    - target: {fileID: 126703306508689490, guid: 79ff3110ab08f6e48a3af2d05f3106fd, type: 3}
+      propertyPath: secondaryLaser
+      value: 
+      objectReference: {fileID: 7652415173220899372}
     - target: {fileID: 5308059032663506381, guid: 79ff3110ab08f6e48a3af2d05f3106fd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 339.4
@@ -780,6 +788,16 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 79ff3110ab08f6e48a3af2d05f3106fd, type: 3}
+--- !u!1 &7652415173220899372 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3363400241652579375, guid: 79ff3110ab08f6e48a3af2d05f3106fd, type: 3}
+  m_PrefabInstance: {fileID: 7652415173220899371}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7652415173220899373 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 964737131175174079, guid: 79ff3110ab08f6e48a3af2d05f3106fd, type: 3}
+  m_PrefabInstance: {fileID: 7652415173220899371}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
