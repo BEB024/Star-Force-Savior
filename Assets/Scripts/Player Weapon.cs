@@ -3,7 +3,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerWeapon : MonoBehaviour
 {
-    [SerializeField] GameObject primaryLaser;
+    [SerializeField] GameObject[] primaryLasers;
     [SerializeField] GameObject secondaryLaser;
 
     bool isPrimaryFiring = false;
@@ -26,10 +26,13 @@ public class PlayerWeapon : MonoBehaviour
 
     void ProcessFiring()
     {
-        var primaryEmmissionModule = primaryLaser.GetComponent<ParticleSystem>().emission;
+        foreach (GameObject laser in primaryLasers)
+        {
+            var primaryEmmissionModule = laser.GetComponent<ParticleSystem>().emission;
+            primaryEmmissionModule.enabled = isPrimaryFiring;
+        }
+            
         var secondaryEmmissionModule = secondaryLaser.GetComponent<ParticleSystem>().emission;
-
-        primaryEmmissionModule.enabled = isPrimaryFiring; // Enable or disable the emission based on the firing state
         secondaryEmmissionModule.enabled = isSecondaryFiring; // Enable or disable the emission based on the firing state
     }
 }
