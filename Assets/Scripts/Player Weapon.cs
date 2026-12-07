@@ -26,6 +26,7 @@ public class PlayerWeapon : MonoBehaviour
         ProcessFiring();
         MoveCrosshair();
         MoveTargetPoint();
+        AimLasers();
     }
 
     public void OnFirePrimary(InputValue value)
@@ -64,6 +65,16 @@ public class PlayerWeapon : MonoBehaviour
         Vector2 mousePosition = Mouse.current.position.ReadValue(); // Get the mouse position in screen space
         Vector3 targetPointPosition = new Vector3(mousePosition.x, mousePosition.y, targetDistance); // Set the distance from the camera
         targetPoint.position = Camera.main.ScreenToWorldPoint(targetPointPosition); // Convert to world space
+    }
+
+    void AimLasers() {
+        Vector3 aimDirection = (targetPoint.position - transform.position).normalized; // Calculate the direction to the target point
+        Quaternion rotationToTarget = Quaternion.LookRotation(aimDirection); // Create a rotation that looks at the target point
+        foreach (GameObject laser in primaryLasers)
+        {
+            laser.transform.rotation = rotationToTarget; // Rotate the primary laser to face the target point
+        }
+        secondaryLaser.transform.rotation = rotationToTarget; // Rotate the secondary laser to face the target point
     }
 
 }
