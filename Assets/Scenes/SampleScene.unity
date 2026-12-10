@@ -246,6 +246,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abbe73c730644834da3720e835684f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShip
+  destroyedVFX: {fileID: 3867662055645895925, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
 --- !u!65 &53178749
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -368,6 +369,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abbe73c730644834da3720e835684f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShip
+  destroyedVFX: {fileID: 3867662055645895925, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
 --- !u!65 &101327873
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -940,6 +942,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abbe73c730644834da3720e835684f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShip
+  destroyedVFX: {fileID: 3867662055645895925, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
 --- !u!1 &1062444389
 GameObject:
   m_ObjectHideFlags: 0
@@ -1094,6 +1097,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abbe73c730644834da3720e835684f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShip
+  destroyedVFX: {fileID: 3867662055645895925, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
 --- !u!65 &1145649090
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1252,6 +1256,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abbe73c730644834da3720e835684f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShip
+  destroyedVFX: {fileID: 3867662055645895925, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
 --- !u!65 &1416737622
 BoxCollider:
   m_ObjectHideFlags: 0
