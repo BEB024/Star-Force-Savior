@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2541995691123343329
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2333486954076239956, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2333486954076239956, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2333486954076239956, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a21725999a146794b8eb3e808601ebd9, type: 2}
+    - target: {fileID: 3622023109983070484, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 245.5475
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622023109983070484, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.00000029038347
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622023109983070484, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 845.8114
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622023109983070484, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622023109983070484, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622023109983070484, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622023109983070484, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622023109983070484, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622023109983070484, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3622023109983070484, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3867662055645895925, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: m_Name
+      value: Enemy Destroyed VFX
+      objectReference: {fileID: 0}
+    - target: {fileID: 6243764187926024231, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: TrailModule.enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6243764187926024231, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: InitialModule.startSpeed.scalar
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 6243764187926024231, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: InitialModule.startLifetime.scalar
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6243764187926024231, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: InitialModule.startSpeed.minMaxState
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6243764187926024231, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: InitialModule.startLifetime.minScalar
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6243764187926024231, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: ColorModule.gradient.maxGradient.ctime3
+      value: 65535
+      objectReference: {fileID: 0}
+    - target: {fileID: 6243764187926024231, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: ColorModule.gradient.maxGradient.key0.g
+      value: 0.070606984
+      objectReference: {fileID: 0}
+    - target: {fileID: 6243764187926024231, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: ColorModule.gradient.maxGradient.key1.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6243764187926024231, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: ColorModule.gradient.maxGradient.key2.g
+      value: 0.6470588
+      objectReference: {fileID: 0}
+    - target: {fileID: 6243764187926024231, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: ColorModule.gradient.maxGradient.key3.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6243764187926024231, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: ColorModule.gradient.maxGradient.key3.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6243764187926024231, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+      propertyPath: ColorModule.gradient.maxGradient.key3.r
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}

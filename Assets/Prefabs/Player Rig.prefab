@@ -14521,10 +14521,11 @@ GameObject:
   m_Component:
   - component: {fileID: 1160568294564723725}
   - component: {fileID: 5279919422912261004}
-  - component: {fileID: 8256738474514826880}
-  - component: {fileID: 126703306508689490}
   - component: {fileID: 3566506441601813547}
   - component: {fileID: 2415594600737881849}
+  - component: {fileID: 8256738474514826880}
+  - component: {fileID: 126703306508689490}
+  - component: {fileID: 8784471217498007685}
   m_Layer: 0
   m_Name: Player Ship
   m_TagString: Untagged
@@ -14580,43 +14581,6 @@ MonoBehaviour:
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
---- !u!114 &8256738474514826880
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4712616069037747594}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 074d47fc20de93a4ab09015e3607f9a6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  moveSpeed: 50
-  xLimitRange: 35
-  yLimitRange: 25
-  shipRollControl: 20
-  shipRotationSpeed: 10
-  shipPitchControl: 20
---- !u!114 &126703306508689490
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4712616069037747594}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 442f05144c2564446bb4d5f40fab0423, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerWeapon
-  primaryLasers:
-  - {fileID: 3696110598826912614}
-  - {fileID: 964737131175174079}
-  secondaryLaser: {fileID: 3363400241652579375}
-  laserCrosshair: {fileID: 0}
-  targetPoint: {fileID: 7197454337447130246}
-  targetDistance: 100
 --- !u!65 &3566506441601813547
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -14665,6 +14629,56 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &8256738474514826880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4712616069037747594}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 074d47fc20de93a4ab09015e3607f9a6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
+  moveSpeed: 50
+  xLimitRange: 35
+  yLimitRange: 25
+  shipRollControl: 20
+  shipRotationSpeed: 10
+  shipPitchControl: 20
+--- !u!114 &126703306508689490
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4712616069037747594}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 442f05144c2564446bb4d5f40fab0423, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerWeapon
+  primaryLasers:
+  - {fileID: 3696110598826912614}
+  - {fileID: 964737131175174079}
+  secondaryLaser: {fileID: 3363400241652579375}
+  laserCrosshair: {fileID: 0}
+  targetPoint: {fileID: 7197454337447130246}
+  targetDistance: 100
+--- !u!114 &8784471217498007685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4712616069037747594}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89270144c7598a5408dee82146c3ef2d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollisionHandler
+  destroyedVFX: {fileID: 5418761979218354099, guid: 21480a0fdeb387e4fb525a68b11aa6a2, type: 3}
 --- !u!1 &5403923882347301365
 GameObject:
   m_ObjectHideFlags: 0
@@ -14832,7 +14846,7 @@ GameObject:
   - component: {fileID: 3520053956520018132}
   m_Layer: 0
   m_Name: Player Rig
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

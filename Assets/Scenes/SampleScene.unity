@@ -246,7 +246,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abbe73c730644834da3720e835684f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShip
-  destroyedVFX: {fileID: 3867662055645895925, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+  destroyedVFX: {fileID: 1651213273241821972, guid: 2c1538913df976742aca8d910555b6c4, type: 3}
 --- !u!65 &53178749
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -369,7 +369,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abbe73c730644834da3720e835684f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShip
-  destroyedVFX: {fileID: 3867662055645895925, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+  destroyedVFX: {fileID: 1651213273241821972, guid: 2c1538913df976742aca8d910555b6c4, type: 3}
 --- !u!65 &101327873
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -829,23 +829,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 885227128}
   m_CullTransparentMesh: 1
---- !u!1 &995736839 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4712616069037747594, guid: 79ff3110ab08f6e48a3af2d05f3106fd, type: 3}
-  m_PrefabInstance: {fileID: 7652415173220899371}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &995736846
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 995736839}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 89270144c7598a5408dee82146c3ef2d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CollisionHandler
 --- !u!1001 &1027881371
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -942,7 +925,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abbe73c730644834da3720e835684f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShip
-  destroyedVFX: {fileID: 3867662055645895925, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+  destroyedVFX: {fileID: 1651213273241821972, guid: 2c1538913df976742aca8d910555b6c4, type: 3}
 --- !u!1 &1062444389
 GameObject:
   m_ObjectHideFlags: 0
@@ -1097,7 +1080,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abbe73c730644834da3720e835684f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShip
-  destroyedVFX: {fileID: 3867662055645895925, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+  destroyedVFX: {fileID: 1651213273241821972, guid: 2c1538913df976742aca8d910555b6c4, type: 3}
 --- !u!65 &1145649090
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1256,7 +1239,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abbe73c730644834da3720e835684f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShip
-  destroyedVFX: {fileID: 3867662055645895925, guid: 23086148028796e4cb7bc9d49d1a4fb7, type: 3}
+  destroyedVFX: {fileID: 1651213273241821972, guid: 2c1538913df976742aca8d910555b6c4, type: 3}
 --- !u!65 &1416737622
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1707,10 +1690,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 4712616069037747594, guid: 79ff3110ab08f6e48a3af2d05f3106fd, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 995736846}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 79ff3110ab08f6e48a3af2d05f3106fd, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

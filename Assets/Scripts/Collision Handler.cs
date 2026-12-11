@@ -2,8 +2,11 @@ using UnityEngine;
 
 public class CollisionHandler : MonoBehaviour
 {
+    [SerializeField] GameObject destroyedVFX;
+
     private void OnTriggerEnter(Collider other)
     {
-        Debug.Log("Hit" + other.name);
+        Instantiate(destroyedVFX, transform.position, Quaternion.identity); // Instantiate the particle system at the enemy ship's position
+        Destroy(this.gameObject);
     }
 }
