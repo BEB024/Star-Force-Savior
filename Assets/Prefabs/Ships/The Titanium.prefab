@@ -14560,7 +14560,7 @@ GameObject:
   - component: {fileID: 1081922830481664853}
   - component: {fileID: 8586489748316709762}
   m_Layer: 0
-  m_Name: Player Ship
+  m_Name: The Titanium
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
