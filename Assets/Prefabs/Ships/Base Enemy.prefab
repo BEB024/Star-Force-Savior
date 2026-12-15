@@ -104,7 +104,7 @@ GameObject:
   - component: {fileID: 8248717608639035087}
   m_Layer: 0
   m_Name: Base Enemy
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -181,6 +181,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShip
   destroyedVFX: {fileID: 1651213273241821972, guid: 2c1538913df976742aca8d910555b6c4, type: 3}
+  hitPoints: 10
 --- !u!1 &8870457772832611480
 GameObject:
   m_ObjectHideFlags: 0

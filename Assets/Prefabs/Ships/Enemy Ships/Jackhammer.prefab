@@ -108,7 +108,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6469754067457011910, guid: 25b9f7f7d6115554ab760f2611088963, type: 3}
       propertyPath: m_Name
-      value: Enemy 4
+      value: Jackhammer
+      objectReference: {fileID: 0}
+    - target: {fileID: 6469754067457011910, guid: 25b9f7f7d6115554ab760f2611088963, type: 3}
+      propertyPath: m_TagString
+      value: Enemy
       objectReference: {fileID: 0}
     - target: {fileID: 7171982480834970281, guid: 25b9f7f7d6115554ab760f2611088963, type: 3}
       propertyPath: m_LocalPosition.x
@@ -149,6 +153,10 @@ PrefabInstance:
     - target: {fileID: 7171982480834970281, guid: 25b9f7f7d6115554ab760f2611088963, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8248717608639035087, guid: 25b9f7f7d6115554ab760f2611088963, type: 3}
+      propertyPath: hitPoints
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
