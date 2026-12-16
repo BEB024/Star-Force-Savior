@@ -158,6 +158,10 @@ PrefabInstance:
       propertyPath: hitPoints
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 8248717608639035087, guid: 25b9f7f7d6115554ab760f2611088963, type: 3}
+      propertyPath: scoreValue
+      value: 70
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 732896327214281843, guid: 25b9f7f7d6115554ab760f2611088963, type: 3}
