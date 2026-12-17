@@ -1,12 +1,15 @@
 using UnityEngine;
+using TMPro;
 
 public class Scoreboard : MonoBehaviour
 {
+    [SerializeField] TMP_Text scoreboardText;
+
     int score = 0;
 
-    public void IncreaseScore(int amount) // Update the score by a specified amount, and is public so that other scripts can call it
+    public void IncreaseScore(int amount)
     {
         score += amount;
-        Debug.Log(score);
+        scoreboardText.text = score.ToString("00000"); // Update the scoreboard text with the new score
     }
 }
